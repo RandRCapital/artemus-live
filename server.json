@@ -1,7 +1,6 @@
 {
-  "status": "online",
-  "host": "37f47ff532ce.pr.edgegap.net",
-  "port": 32539,
-  "updated": "2026-12-06T21:12:42Z",
-  "expires": "2026-12-06T22:10:42Z"
+  "status": "offline",
+  "host": "",
+  "port": 0,
+  "updated": "2026-12-06T21:50:42Z"
 }
