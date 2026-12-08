@@ -1,7 +1,6 @@
 {
-  "status": "online",
-  "host": "cffcbc378593.pr.edgegap.net",
-  "port": 31900,
-  "updated": "2026-12-08T16:50:42Z",
-  "expires": "2026-12-08T17:48:42Z"
+  "status": "offline",
+  "host": "",
+  "port": 0,
+  "updated": "2026-12-08T17:28:42Z"
 }
