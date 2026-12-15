@@ -1,7 +1,6 @@
 {
-  "status": "online",
-  "host": "3e396dcad2db.pr.edgegap.net",
-  "port": 31628,
-  "updated": "2026-12-15T22:54:42Z",
-  "expires": "2026-12-15T23:52:42Z"
+  "status": "offline",
+  "host": "",
+  "port": 0,
+  "updated": "2026-12-15T23:32:42Z"
 }
