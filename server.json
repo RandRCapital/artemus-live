@@ -1,7 +1,6 @@
 {
-  "status": "online",
-  "host": "ceb17775c7de.pr.edgegap.net",
-  "port": 32547,
-  "updated": "2026-12-16T22:12:42Z",
-  "expires": "2026-12-16T23:10:42Z"
+  "status": "offline",
+  "host": "",
+  "port": 0,
+  "updated": "2026-12-16T22:50:42Z"
 }
