@@ -1,7 +1,6 @@
 {
-  "status": "online",
-  "host": "b2c0072da521.pr.edgegap.net",
-  "port": 32219,
-  "updated": "2026-12-19T00:12:42Z",
-  "expires": "2026-12-19T01:10:42Z"
+  "status": "offline",
+  "host": "",
+  "port": 0,
+  "updated": "2026-12-19T00:50:42Z"
 }
